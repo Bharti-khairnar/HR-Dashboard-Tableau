@@ -2,8 +2,6 @@
 
 An interactive **Tableau HR Analytics Dashboard** designed to provide leadership and HR teams with a comprehensive view of workforce headcount, demographics, employee performance, and compensation structures.
 
-![Dashboard Screenshot](Images/Final_Dashboard.png )
-
 ## 📊 Key Metrics & Insights
 
 Based on the current dataset overview:
@@ -13,6 +11,9 @@ Based on the current dataset overview:
 * **Gender Split:** 54% Male | 46% Female
 * **Workforce Distribution:** 70% Headquarters (HQ) vs. 30% Branches
 * **Largest Department:** Operations (2,719 employees), followed by Sales (1,831) and Customer Service (1,489)
+
+
+![Dashboard Screenshot](Images/Final_Dashboard.png )
 
 ## 🧩 Dashboard Architecture
 
